@@ -1,0 +1,753 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Chatnalli Foods – Authentic Karnataka Homemade Snacks | Bengaluru</title>
+  <meta name="description" content="Chatnalli Foods brings you authentic Karnataka homemade snacks – Nippattu, Ragi Kilsa, Churumuri, Chigni, Banana Chips & more. Made with love in Bengaluru, Rajajinagar." />
+  <meta name="keywords" content="Chatnalli Foods, Nippattu, Ragi Kilsa, Churumuri, Karnataka snacks, homemade snacks, Bengaluru, Rajajinagar, traditional food" />
+  <meta property="og:title" content="Chatnalli Foods – Authentic Karnataka Homemade Snacks" />
+  <meta property="og:description" content="Traditional Karnataka homemade snacks crafted with pure ingredients and love." />
+  <meta property="og:type" content="website" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <!-- Preloader Screen -->
+  <div class="preloader" id="preloader">
+    <div class="preloader__content">
+      <div class="preloader__logo-wrap">
+        <img src="logo.jpg" alt="Chatnalli Foods – ಚಟ್ನಳ್ಳಿ ಫುಡ್ಸ್" class="preloader__logo-img" />
+      </div>
+      <div class="preloader__spinner"></div>
+    </div>
+  </div>
+
+  <!-- Scroll Progress Indicator -->
+  <div class="scroll-progress" id="scroll-progress"></div>
+
+  <!-- ══════════ NAVBAR ══════════ -->
+  <nav class="navbar" id="navbar">
+    <div class="container navbar__inner">
+      <a href="#home" class="navbar__logo" id="nav-logo">
+        <img src="logo.jpg" alt="Chatnalli Foods – ಚಟ್ನಳ್ಳಿ ಫುಡ್ಸ್" class="navbar__logo-img" />
+        <span class="navbar__tagline">ಉಳ್ಳವರು ಕೊಳ್ಳಲಿ, ಉಳುವವರು ಉಳಿಯಲಿ</span>
+      </a>
+
+      <ul class="navbar__links" id="navbar-links">
+        <li><a href="#home">Home</a></li>
+        <li><a href="#about">About</a></li>
+        <li><a href="#menu">Our Menu</a></li>
+        <li><a href="#gallery">Gallery</a></li>
+        <li><a href="#contact" class="navbar__cta">Order Now</a></li>
+      </ul>
+
+      <div class="navbar__hamburger" id="hamburger" aria-label="Toggle menu">
+        <span></span><span></span><span></span>
+      </div>
+    </div>
+  </nav>
+
+  <!-- ══════════ HERO ══════════ -->
+  <section class="hero" id="home">
+    <div class="hero__bg"></div>
+    <div class="hero__orb hero__orb--1"></div>
+    <div class="hero__orb hero__orb--2"></div>
+
+    <div class="container hero__inner">
+      <!-- LEFT: Text -->
+      <div class="hero__content">
+        <h1 class="hero__title">
+          Taste the <span class="highlight">Authentic Karnataka</span>
+        </h1>
+        <p class="hero__subtitle">
+          Handcrafted traditional snacks made with pure organic ingredients, age-old recipes, and the warmth of home cooking — straight from our kitchen in Chatnalli to customers across Karnataka.
+        </p>
+      </div>
+
+      <!-- RIGHT: Visual Carousel -->
+      <div class="hero__visual">
+        <div class="menu__carousel-container hero__carousel-container">
+          <button class="carousel-nav carousel-nav--prev" id="hero-menu-prev" aria-label="Previous slide">❮</button>
+          <button class="carousel-nav carousel-nav--next" id="hero-menu-next" aria-label="Next slide">❯</button>
+          
+          <div class="menu__carousel-viewport">
+            <div class="menu__grid" id="hero-menu-grid">
+              <!-- Nippattu -->
+              <div class="menu-card" data-cat="snacks" data-name="Nippattu" data-img="11.jpeg">
+                <div class="menu-card__img-wrap">
+                  <img class="menu-card__img" src="11.jpeg" alt="Nippattu – crunchy Karnataka snack" />
+                  <div class="menu-card__overlay"><span class="menu-card__overlay-btn">View Details</span></div>
+                </div>
+                <div class="menu-card__body">
+                  <div class="menu-card__cat">Snacks</div>
+                  <div class="menu-card__name">Nippattu</div>
+                  <div class="menu-card__kannada">ನಿಪ್ಪಟ್ಟು</div>
+                </div>
+              </div>
+
+              <!-- Ragi Kilsa -->
+              <div class="menu-card" data-cat="sweets" data-name="Ragi Kilsa" data-img="5.jpeg">
+                <div class="menu-card__img-wrap">
+                  <img class="menu-card__img" src="5.jpeg" alt="Ragi Kilsa – nutritious sweet" />
+                  <div class="menu-card__overlay"><span class="menu-card__overlay-btn">View Details</span></div>
+                </div>
+                <div class="menu-card__body">
+                  <div class="menu-card__cat">Sweets</div>
+                  <div class="menu-card__name">Ragi Kilsa</div>
+                  <div class="menu-card__kannada">ರಾಗಿ ಕಿಲ್ಸಾ</div>
+                </div>
+              </div>
+
+              <!-- Churumuri -->
+              <div class="menu-card" data-cat="snacks" data-name="Churumuri" data-img="6.jpeg">
+                <div class="menu-card__img-wrap">
+                  <img class="menu-card__img" src="6.jpeg" alt="Churumuri – spicy puffed rice" />
+                  <div class="menu-card__overlay"><span class="menu-card__overlay-btn">View Details</span></div>
+                </div>
+                <div class="menu-card__body">
+                  <div class="menu-card__cat">Snacks</div>
+                  <div class="menu-card__name">Churumuri</div>
+                  <div class="menu-card__kannada">ಚುರುಮುರಿ</div>
+                </div>
+              </div>
+
+              <!-- Maldhi -->
+              <div class="menu-card" data-cat="sweets" data-name="Maldhi" data-img="10.jpeg">
+                <div class="menu-card__img-wrap">
+                  <img class="menu-card__img" src="10.jpeg" alt="Maldhi – traditional sweet powder" />
+                  <div class="menu-card__overlay"><span class="menu-card__overlay-btn">View Details</span></div>
+                </div>
+                <div class="menu-card__body">
+                  <div class="menu-card__cat">Sweets</div>
+                  <div class="menu-card__name">Maldhi</div>
+                  <div class="menu-card__kannada">ಮಾಲ್ದಿ</div>
+                </div>
+              </div>
+
+              <!-- Chigni -->
+              <div class="menu-card" data-cat="sweets" data-name="Chigni" data-img="7.jpeg">
+                <div class="menu-card__img-wrap">
+                  <img class="menu-card__img" src="7.jpeg" alt="Chigni – sesame jaggery balls" />
+                  <div class="menu-card__overlay"><span class="menu-card__overlay-btn">View Details</span></div>
+                </div>
+                <div class="menu-card__body">
+                  <div class="menu-card__cat">Sweets</div>
+                  <div class="menu-card__name">Chigni</div>
+                  <div class="menu-card__kannada">ಚಿಗಣಿ</div>
+                </div>
+              </div>
+
+              <!-- Banana Chips -->
+              <div class="menu-card" data-cat="snacks" data-name="Banana Chips" data-img="3.jpeg">
+                <div class="menu-card__img-wrap">
+                  <img class="menu-card__img" src="3.jpeg" alt="Spicy banana chips" />
+                  <div class="menu-card__overlay"><span class="menu-card__overlay-btn">View Details</span></div>
+                </div>
+                <div class="menu-card__body">
+                  <div class="menu-card__cat">Snacks</div>
+                  <div class="menu-card__name">Banana Chips</div>
+                  <div class="menu-card__kannada">ಬಾಳೆಕಾಯಿ ಚಿಪ್ಸ್</div>
+                </div>
+              </div>
+
+              <!-- Avalakki Khara -->
+              <div class="menu-card" data-cat="snacks" data-name="Avalakki Khara" data-img="8.jpeg">
+                <div class="menu-card__img-wrap">
+                  <img class="menu-card__img" src="8.jpeg" alt="Avalakki Khara – spicy poha mix" />
+                  <div class="menu-card__overlay"><span class="menu-card__overlay-btn">View Details</span></div>
+                </div>
+                <div class="menu-card__body">
+                  <div class="menu-card__cat">Snacks</div>
+                  <div class="menu-card__name">Avalakki Khara</div>
+                  <div class="menu-card__kannada">ಅವಲಕ್ಕಿ ಖಾರ</div>
+                </div>
+              </div>
+            </div>
+          </div>
+          <!-- Floating badges -->
+          <div class="hero__badge-float hero__badge-float--top">
+            <div class="badge-float__icon badge-float__icon--green">🌿</div>
+            <div class="badge-float__text">
+              <strong>100% Natural</strong>
+              <span>No preservatives</span>
+            </div>
+          </div>
+          <div class="hero__badge-float hero__badge-float--bot">
+            <div class="badge-float__icon badge-float__icon--gold">🏠</div>
+            <div class="badge-float__text">
+              <strong>Home Made</strong>
+              <span>Traditional recipes</span>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <!-- Hero Actions & Stats below the Carousel -->
+      <div class="hero__actions-wrap">
+        <div class="hero__btns">
+          <a href="#menu" class="btn-primary" id="hero-menu-btn">🍽️ Explore Menu</a>
+          <a href="#contact" class="btn-outline" id="hero-order-btn">📞 Order Now</a>
+          <a href="https://www.zomato.com/id/bangalore/chatnalli-foods-rajajinagar-bangalore/order" target="_blank" class="btn-zomato" id="hero-zomato-btn">❤️ Order on Zomato</a>
+        </div>
+
+        <div class="hero__stats">
+          <div>
+            <div class="hero__stat-num">8+</div>
+            <div class="hero__stat-label">Signature Products</div>
+          </div>
+          <div>
+            <div class="hero__stat-num">100%</div>
+            <div class="hero__stat-label">Homemade & Pure</div>
+          </div>
+          <div>
+            <div class="hero__stat-num">5★</div>
+            <div class="hero__stat-label">Customer Rating</div>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <div class="hero__scroll-hint">Scroll</div>
+  </section>
+
+  <!-- ══════════ FEATURES STRIP ══════════ -->
+  <section class="features-strip">
+    <div class="container">
+      <div class="features-strip__grid">
+        <div class="feature-item reveal">
+          <div class="feature-item__icon">🌿</div>
+          <div>
+            <div class="feature-item__title">Pure Organic Ingredients</div>
+            <div class="feature-item__desc">No artificial colours or flavours</div>
+          </div>
+        </div>
+        <div class="feature-item reveal reveal-delay-1">
+          <div class="feature-item__icon">🏠</div>
+          <div>
+            <div class="feature-item__title">Homemade with Love</div>
+            <div class="feature-item__desc">Traditional Karnataka recipes</div>
+          </div>
+        </div>
+        <div class="feature-item reveal reveal-delay-2">
+          <div class="feature-item__icon">🚚</div>
+          <div>
+            <div class="feature-item__title">Fresh to Doorstep</div>
+            <div class="feature-item__desc">Freshly packed, quick delivery</div>
+          </div>
+        </div>
+        <div class="feature-item reveal reveal-delay-3">
+          <div class="feature-item__icon">💯</div>
+          <div>
+            <div class="feature-item__title">No Preservatives</div>
+            <div class="feature-item__desc">Hygienic & healthy always</div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ══════════ ABOUT ══════════ -->
+  <section class="about" id="about">
+    <div class="container about__inner">
+      <!-- Image Mosaic -->
+      <div class="about__img-mosaic reveal">
+        <div class="about__img-card about__img-card--large">
+          <img src="1.jpeg" alt="Chatnalli Foods Menu" />
+        </div>
+        <div class="about__img-card">
+          <img src="7.jpeg" alt="Chigni - sesame balls" />
+        </div>
+        <div class="about__img-card">
+          <img src="8.jpeg" alt="Churumuri puffed rice" />
+        </div>
+      </div>
+
+      <!-- Text -->
+      <div class="about__text">
+        <div class="section-tag">Our Story</div>
+        <h2 class="section-title">Made with <span>Tradition</span>,<br/>Served with Love</h2>
+
+        <blockquote class="about__quote">
+          "Every bite carries the flavour of Karnataka — crafted with generations of wisdom and the finest natural ingredients."
+        </blockquote>
+
+        <p class="about__desc">
+          Chatnalli Foods was born out of a passion for preserving the authentic tastes of Karnataka. Based in the heart of Rajajinagar, Bengaluru, we handcraft every product using age-old recipes passed down through generations.
+        </p>
+        <p class="about__desc">
+          From the crunch of our Nippattu to the wholesome sweetness of Ragi Kilsa, each item is made with pure organic jaggery, fresh spices, and zero preservatives — because your family deserves nothing but the best.
+        </p>
+
+        <div class="about__values">
+          <span class="badge badge--green">🌿 Organic Jaggery</span>
+          <span class="badge badge--gold">🔥 Freshly Made</span>
+          <span class="badge badge--green">🏠 Home Kitchen</span>
+          <span class="badge badge--gold">❤️ With Love</span>
+          <span class="badge badge--green">🌶️ Authentic Spices</span>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ══════════ MENU ══════════ -->
+  <section class="menu" id="menu">
+    <div class="container">
+      <div class="menu__header reveal">
+        <div class="section-tag">Food Menu</div>
+        <h2 class="section-title">Our <span>Signature</span> Collection</h2>
+        <p class="section-subtitle">Authentic Karnataka snacks made fresh with pure ingredients</p>
+      </div>
+
+      <!-- Filters -->
+      <div class="menu__filters reveal">
+        <button class="filter-btn active" data-filter="all" id="filter-all">All Items</button>
+        <button class="filter-btn" data-filter="snacks" id="filter-snacks">🥨 Snacks</button>
+        <button class="filter-btn" data-filter="sweets" id="filter-sweets">🍬 Sweets</button>
+      </div>
+
+      <!-- Carousel Wrapper -->
+      <div class="menu__carousel-container reveal">
+        <button class="carousel-nav carousel-nav--prev" id="menu-prev" aria-label="Previous slide">❮</button>
+        <button class="carousel-nav carousel-nav--next" id="menu-next" aria-label="Next slide">❯</button>
+        
+        <div class="menu__carousel-viewport">
+          <div class="menu__grid" id="menu-grid">
+
+        <!-- Nippattu -->
+        <div class="menu-card reveal" data-cat="snacks"
+             data-name="Nippattu" data-img="11.jpeg">
+          <div class="menu-card__img-wrap">
+            <img class="menu-card__img"
+                 src="11.jpeg"
+                 alt="Nippattu – crunchy Karnataka snack" />
+            <div class="menu-card__overlay">
+              <span class="menu-card__overlay-btn">View Details</span>
+            </div>
+          </div>
+          <div class="menu-card__body">
+            <div class="menu-card__cat">Snacks</div>
+            <div class="menu-card__name">Nippattu</div>
+            <div class="menu-card__kannada">ನಿಪ್ಪಟ್ಟು</div>
+
+          </div>
+        </div>
+
+        <!-- Ragi Kilsa -->
+        <div class="menu-card reveal reveal-delay-1" data-cat="sweets"
+             data-name="Ragi Kilsa" data-img="5.jpeg">
+          <div class="menu-card__img-wrap">
+            <img class="menu-card__img"
+                 src="5.jpeg"
+                 alt="Ragi Kilsa – nutritious sweet" />
+            <div class="menu-card__overlay">
+              <span class="menu-card__overlay-btn">View Details</span>
+            </div>
+          </div>
+          <div class="menu-card__body">
+            <div class="menu-card__cat">Sweets</div>
+            <div class="menu-card__name">Ragi Kilsa</div>
+            <div class="menu-card__kannada">ರಾಗಿ ಕಿಲ್ಸಾ</div>
+
+          </div>
+        </div>
+
+        <!-- Churumuri -->
+        <div class="menu-card reveal reveal-delay-2" data-cat="snacks"
+             data-name="Churumuri" data-img="6.jpeg">
+          <div class="menu-card__img-wrap">
+            <img class="menu-card__img"
+                 src="6.jpeg"
+                 alt="Churumuri – spicy puffed rice" />
+            <div class="menu-card__overlay">
+              <span class="menu-card__overlay-btn">View Details</span>
+            </div>
+          </div>
+          <div class="menu-card__body">
+            <div class="menu-card__cat">Snacks</div>
+            <div class="menu-card__name">Churumuri</div>
+            <div class="menu-card__kannada">ಚುರುಮುರಿ</div>
+
+          </div>
+        </div>
+
+        <!-- Maldhi -->
+        <div class="menu-card reveal" data-cat="sweets"
+             data-name="Maldhi" data-img="10.jpeg">
+          <div class="menu-card__img-wrap">
+            <img class="menu-card__img"
+                 src="10.jpeg"
+                 alt="Maldhi – traditional sweet powder" />
+            <div class="menu-card__overlay">
+              <span class="menu-card__overlay-btn">View Details</span>
+            </div>
+          </div>
+          <div class="menu-card__body">
+            <div class="menu-card__cat">Sweets</div>
+            <div class="menu-card__name">Maldhi</div>
+            <div class="menu-card__kannada">ಮಾಲ್ದಿ</div>
+
+          </div>
+        </div>
+
+        <!-- Chigni -->
+        <div class="menu-card reveal reveal-delay-1" data-cat="sweets"
+             data-name="Chigni" data-img="7.jpeg">
+          <div class="menu-card__img-wrap">
+            <img class="menu-card__img"
+                 src="7.jpeg"
+                 alt="Chigni – sesame jaggery balls" />
+            <div class="menu-card__overlay">
+              <span class="menu-card__overlay-btn">View Details</span>
+            </div>
+          </div>
+          <div class="menu-card__body">
+            <div class="menu-card__cat">Sweets</div>
+            <div class="menu-card__name">Chigni</div>
+            <div class="menu-card__kannada">ಚಿಗಣಿ</div>
+
+          </div>
+        </div>
+
+        <!-- Banana Chips -->
+        <div class="menu-card reveal reveal-delay-2" data-cat="snacks"
+             data-name="Banana Chips" data-img="3.jpeg">
+          <div class="menu-card__img-wrap">
+            <img class="menu-card__img"
+                 src="3.jpeg"
+                 alt="Spicy banana chips" />
+            <div class="menu-card__overlay">
+              <span class="menu-card__overlay-btn">View Details</span>
+            </div>
+          </div>
+          <div class="menu-card__body">
+            <div class="menu-card__cat">Snacks</div>
+            <div class="menu-card__name">Banana Chips</div>
+            <div class="menu-card__kannada">ಬಾಳೆಕಾಯಿ ಚಿಪ್ಸ್</div>
+
+          </div>
+        </div>
+
+
+
+        <!-- Avalakki Khara -->
+        <div class="menu-card reveal reveal-delay-1" data-cat="snacks"
+             data-name="Avalakki Khara" data-img="8.jpeg">
+          <div class="menu-card__img-wrap">
+            <img class="menu-card__img"
+                 src="8.jpeg"
+                 alt="Avalakki Khara – spicy poha mix" />
+            <div class="menu-card__overlay">
+              <span class="menu-card__overlay-btn">View Details</span>
+            </div>
+          </div>
+          <div class="menu-card__body">
+            <div class="menu-card__cat">Snacks</div>
+            <div class="menu-card__name">Avalakki Khara</div>
+            <div class="menu-card__kannada">ಅವಲಕ್ಕಿ ಖಾರ</div>
+
+          </div>
+        </div>
+
+
+          </div><!-- end menu__grid -->
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ══════════ GALLERY ══════════ -->
+  <section class="gallery" id="gallery">
+    <div class="container">
+      <div class="gallery__header reveal">
+        <div class="section-tag">Gallery</div>
+        <h2 class="section-title">Fresh from Our <span>Kitchen</span></h2>
+        <p class="section-subtitle" style="margin: 12px auto 0;">A peek into our handcrafted creations</p>
+      </div>
+
+      <div class="gallery__grid reveal">
+        <div class="gallery__item"
+             data-lb="2.jpeg"
+             data-lb-caption="Chatnalli Foods – Product Range">
+          <img src="2.jpeg" alt="Chatnalli Foods product range" />
+          <div class="gallery__item__caption">Full Product Range</div>
+        </div>
+
+        <div class="gallery__item"
+             data-lb="1.jpeg"
+             data-lb-caption="Chatnalli Foods – Food Menu">
+          <img src="1.jpeg" alt="Chatnalli Foods Food Menu" />
+          <div class="gallery__item__caption">Food Menu & Prices</div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ══════════ TESTIMONIALS ══════════ -->
+  <section class="trust" id="testimonials">
+    <div class="container">
+      <div class="trust__header reveal">
+        <div class="section-tag">Customer Love</div>
+        <h2 class="section-title">What Our <span>Customers</span> Say</h2>
+        <p class="section-subtitle">Real experiences from our happy customers</p>
+      </div>
+
+      <div class="trust__grid">
+        <div class="trust-card reveal">
+          <div class="trust-card__stars">★★★★★</div>
+          <p class="trust-card__text">
+            "The Nippattu is absolutely divine! Reminds me of my grandmother's cooking. 
+            Perfectly crunchy and full of flavor. We now order every week without fail!"
+          </p>
+          <div class="trust-card__author">
+            <div class="trust-card__avatar">P</div>
+            <div>
+              <div class="trust-card__name">Priya Sharma</div>
+              <div class="trust-card__loc">📍 Rajajinagar, Bengaluru</div>
+            </div>
+          </div>
+        </div>
+
+        <div class="trust-card reveal reveal-delay-1">
+          <div class="trust-card__stars">★★★★★</div>
+          <p class="trust-card__text">
+            "Ragi Kilsa is a game-changer! My kids love it and I feel good knowing it's made 
+            with pure ingredients. The taste is authentic and packaging is very hygienic."
+          </p>
+          <div class="trust-card__author">
+            <div class="trust-card__avatar">A</div>
+            <div>
+              <div class="trust-card__name">Anitha Reddy</div>
+              <div class="trust-card__loc">📍 Malleshwaram, Bengaluru</div>
+            </div>
+          </div>
+        </div>
+
+        <div class="trust-card reveal reveal-delay-2">
+          <div class="trust-card__stars">★★★★★</div>
+          <p class="trust-card__text">
+            "Ordered Churumuri and Banana Chips as a gift pack for my parents. They loved it! 
+            Truly authentic Karnataka flavors — can't find this quality anywhere else."
+          </p>
+          <div class="trust-card__author">
+            <div class="trust-card__avatar">R</div>
+            <div>
+              <div class="trust-card__name">Ravi Kumar</div>
+              <div class="trust-card__loc">📍 Vijayanagar, Bengaluru</div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ══════════ CONTACT ══════════ -->
+  <section class="contact" id="contact">
+    <div class="container contact__inner">
+      <!-- Left: Info -->
+      <div>
+        <div class="section-tag">Get In Touch</div>
+        <h2 class="section-title">Order Now or<br/><span>Visit Us</span></h2>
+        <p class="section-subtitle">
+          Place your order directly by calling us or visiting our store. 
+          We deliver within Bengaluru!
+        </p>
+
+        <div class="contact__info-card reveal">
+          <div class="contact__info-item">
+            <div class="contact__info-icon">📍</div>
+            <div>
+              <div class="contact__info-label">Our Address</div>
+              <div class="contact__info-val">
+                Chatnalli Foods, 07, Sri Ram Mandir Complex,<br/>
+                10th Main Road, Rajajinagar, 3rd Block,<br/>
+                Bengaluru – 560010
+              </div>
+            </div>
+          </div>
+          <div class="contact__info-item">
+            <div class="contact__info-icon">📞</div>
+            <div>
+              <div class="contact__info-label">Call / WhatsApp</div>
+              <div class="contact__info-val">
+                <a href="tel:8105734029" style="color: var(--clr-gold);">8105734029</a><br/>
+                <a href="tel:9945683579" style="color: var(--clr-gold);">9945683579</a>
+              </div>
+            </div>
+          </div>
+          <div class="contact__info-item">
+            <div class="contact__info-icon">🕐</div>
+            <div>
+              <div class="contact__info-label">Opening Hours</div>
+              <div class="contact__info-val">Monday – Saturday: 9 AM – 8 PM<br/>Sunday: 10 AM – 5 PM</div>
+            </div>
+          </div>
+          <div class="contact__info-item">
+            <div class="contact__info-icon">🚚</div>
+            <div>
+              <div class="contact__info-label">Delivery</div>
+              <div class="contact__info-val">Home delivery available within Bengaluru. Fresh orders dispatched daily.</div>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <!-- Right: Form -->
+      <div class="contact__form reveal reveal-delay-1">
+        <h3>Send Us a Message</h3>
+        <p>We'll get back to you as soon as possible!</p>
+
+        <form id="contact-form" novalidate>
+          <div class="form-row">
+            <div class="form-group">
+              <label for="name">Your Name</label>
+              <input type="text" id="name" name="name" placeholder="Priya Kumar" required />
+            </div>
+            <div class="form-group">
+              <label for="phone">Phone Number</label>
+              <input type="tel" id="phone" name="phone" placeholder="98XXXXXXXX" required />
+            </div>
+          </div>
+          <div class="form-group">
+            <label for="product">Interested In</label>
+            <select id="product" name="product">
+              <option value="">Select a product…</option>
+              <option value="nippattu">Nippattu – ₹60/100gm</option>
+              <option value="ragi-kilsa">Ragi Kilsa – ₹100/250gm</option>
+              <option value="churumuri">Churumuri – ₹45/100gm</option>
+              <option value="maldhi">Maldhi – ₹100/250gm</option>
+              <option value="chigni">Chigni – ₹100/10pcs</option>
+              <option value="banana-chips">Banana Chips – ₹50/100gm</option>
+              <option value="avalakki-khara">Avalakki Khara – ₹80/100gm</option>
+              <option value="combo">Combo / Gift Pack</option>
+            </select>
+          </div>
+          <div class="form-group">
+            <label for="message">Message / Address for Delivery</label>
+            <textarea id="message" name="message" placeholder="Your delivery address or any special requests…"></textarea>
+          </div>
+          <button type="submit" class="btn-submit" id="submit-btn">
+            🛒 Place Order / Send Message
+          </button>
+        </form>
+      </div>
+    </div>
+  </section>
+
+  <!-- ══════════ FOOTER ══════════ -->
+  <footer class="footer">
+    <div class="container">
+      <div class="footer__inner">
+        <!-- Brand -->
+        <div>
+          <div class="footer__brand-name">Chatnalli Foods</div>
+          <div class="footer__brand-kannada">ಚಟ್ನಳ್ಳಿ ಫುಡ್ಸ್</div>
+          <p class="footer__brand-desc">
+            Authentic Karnataka homemade snacks crafted with pure organic ingredients, 
+            traditional recipes, and love from our kitchen in Bengaluru.
+          </p>
+          <div class="footer__socials-clean">
+            <a href="https://www.instagram.com/popular/chatnalli-foods" target="_blank" class="footer__social-btn-clean" aria-label="Instagram" title="Instagram">
+              <svg class="footer__social-svg" viewBox="0 0 24 24" fill="currentColor">
+                <path d="M12 2.163c3.204 0 3.584.012 4.85.07 3.252.148 4.771 1.691 4.919 4.919.058 1.265.069 1.645.069 4.849 0 3.205-.012 3.584-.069 4.849-.149 3.225-1.664 4.771-4.919 4.919-1.266.058-1.644.07-4.85.07-3.204 0-3.584-.012-4.849-.07-3.26-.149-4.771-1.699-4.919-4.92-.058-1.265-.07-1.644-.07-4.849 0-3.204.013-3.583.07-4.849.149-3.227 1.664-4.771 4.919-4.919 1.266-.057 1.645-.069 4.849-.069zM12 0C8.741 0 8.333.014 7.053.072 2.695.272.273 2.69.073 7.051.014 8.333 0 8.741 0 12c0 3.259.014 3.668.072 4.948.2 4.358 2.618 6.78 6.98 6.98 1.281.058 1.689.072 4.948.072 3.259 0 3.668-.014 4.948-.072 4.354-.2 6.782-2.618 6.979-6.98.059-1.28.073-1.689.073-4.948 0-3.259-.014-3.667-.072-4.947-.196-4.354-2.617-6.78-6.979-6.98C15.668.014 15.259 0 12 0zm0 5.838a6.162 6.162 0 100 12.324 6.162 6.162 0 000-12.324zM12 16a4 4 0 110-8 4 4 0 010 8zm6.406-11.845a1.44 1.44 0 100 2.881 1.44 1.44 0 000-2.881z"/>
+              </svg>
+              <span>Instagram</span>
+            </a>
+            <a href="https://www.youtube.com/watch?v=6iJ7HJ9w8I8" target="_blank" class="footer__social-btn-clean" aria-label="YouTube" title="YouTube">
+              <svg class="footer__social-svg" viewBox="0 0 24 24" fill="currentColor">
+                <path d="M23.498 6.163a3.003 3.003 0 00-2.11-2.11C19.518 3.545 12 3.545 12 3.545s-7.518 0-9.388.508a3.003 3.003 0 00-2.11 2.11C0 8.033 0 12 0 12s0 3.967.502 5.837a3.003 3.003 0 002.11 2.11c1.87.508 9.388.508 9.388.508s7.518 0 9.388-.508a3.003 3.003 0 002.11-2.11C24 15.967 24 12 24 12s0-3.967-.502-5.837zM9.545 15.568V8.432L15.818 12l-6.273 3.568z"/>
+              </svg>
+              <span>YouTube</span>
+            </a>
+            <a href="https://www.zomato.com/id/bangalore/chatnalli-foods-rajajinagar-bangalore/order" target="_blank" class="footer__social-btn-clean footer__social-btn-clean--zomato" aria-label="Zomato" title="Zomato">
+              <svg class="footer__social-svg" viewBox="0 0 24 24" fill="currentColor">
+                <path d="M12 21.35l-1.45-1.32C5.4 15.36 2 12.28 2 8.5 2 5.42 4.42 3 7.5 3c1.74 0 3.41.81 4.5 2.09C13.09 3.81 14.76 3 16.5 3 19.58 3 22 5.42 22 8.5c0 3.78-3.4 6.86-8.55 11.54L12 21.35z"/>
+              </svg>
+              <span>Zomato</span>
+            </a>
+          </div>
+        </div>
+
+        <!-- Quick Links -->
+        <div>
+          <div class="footer__col-title">Quick Links</div>
+          <a href="#home"    class="footer__col-link">Home</a>
+          <a href="#about"   class="footer__col-link">About Us</a>
+          <a href="#menu"    class="footer__col-link">Our Menu</a>
+          <a href="#gallery" class="footer__col-link">Gallery</a>
+          <a href="#contact" class="footer__col-link">Contact & Order</a>
+        </div>
+
+        <!-- Products -->
+        <div>
+          <div class="footer__col-title">Our Products</div>
+          <a href="#menu" class="footer__col-link">Nippattu</a>
+          <a href="#menu" class="footer__col-link">Ragi Kilsa</a>
+          <a href="#menu" class="footer__col-link">Churumuri</a>
+          <a href="#menu" class="footer__col-link">Chigni</a>
+          <a href="#menu" class="footer__col-link">Banana Chips</a>
+
+          <a href="#menu" class="footer__col-link">Maldhi</a>
+        </div>
+
+        <!-- Location Map -->
+        <div>
+          <div class="footer__col-title">Our Location</div>
+          <div class="footer__map-card" id="footer-map-container">
+            <iframe 
+              src="https://maps.google.com/maps?q=Chatnalli%20Foods,%20Rajajinagar,%20Bengaluru&t=&z=16&ie=UTF8&iwloc=&output=embed" 
+              class="footer__map-iframe"
+              allowfullscreen="" 
+              loading="lazy" 
+              referrerpolicy="no-referrer-when-downgrade"
+              title="Google Map location of Chatnalli Foods">
+            </iframe>
+          </div>
+        </div>
+      </div>
+
+      <div class="footer__bottom">
+        <span>© 2026 Chatnalli Foods. All rights reserved.</span>
+        <span>
+          by <a href="https://www.trustwork.co.in" target="_blank">www.trustwork.co.in</a> &nbsp;|&nbsp;
+          <a href="tel:+919353010107">+91 93530 10107</a> &nbsp;|&nbsp;
+          <a href="mailto:support@trustwork.co.in">support@trustwork.co.in</a>
+        </span>
+      </div>
+    </div>
+  </footer>
+
+  <!-- ══════════ LIGHTBOX ══════════ -->
+  <div class="lightbox" id="lightbox" role="dialog" aria-modal="true" aria-label="Image preview">
+    <div class="lightbox__content">
+      <button class="lightbox__close" id="lightbox-close" aria-label="Close">✕</button>
+      <img class="lightbox__img" id="lightbox-img" src="" alt="Gallery image" />
+      <div class="lightbox__caption" id="lightbox-caption"></div>
+    </div>
+  </div>
+
+  <!-- ══════════ TOAST ══════════ -->
+  <div class="toast" id="toast" role="alert"></div>
+
+  <!-- ══════════ FLOATING CONTACT WIDGET ══════════ -->
+  <div class="floating-contact">
+    <a href="tel:8105734029" class="floating-contact__btn floating-contact__btn--call" aria-label="Call Us" title="Call Chatnalli Foods">
+      <span class="floating-contact__icon">
+        <svg viewBox="0 0 24 24" fill="currentColor">
+          <path d="M6.62 10.79a15.15 15.15 0 006.59 6.59l2.2-2.2a1 1 0 011.11-.27 11.36 11.36 0 004.1 1.01 1 1 0 011 1v3.5a1 1 0 01-1 1A16 16 0 013 4a1 1 0 011-1h3.5a1 1 0 011 1 11.36 11.36 0 001.01 4.1 1 1 0 01-.27 1.11z"/>
+        </svg>
+      </span>
+    </a>
+    <a href="https://wa.me/918105734029" target="_blank" class="floating-contact__btn floating-contact__btn--whatsapp" aria-label="Chat on WhatsApp" title="WhatsApp Chatnalli Foods">
+      <span class="floating-contact__icon">
+        <svg viewBox="0 0 24 24" fill="currentColor">
+          <path d="M12.012 2c-5.506 0-9.989 4.478-9.99 9.984a9.96 9.96 0 001.37 5.054L2 22l5.077-1.331a9.932 9.932 0 004.93 1.315h.005c5.507 0 9.99-4.478 9.991-9.986.002-2.668-1.037-5.176-2.927-7.067C17.186 3.04 14.682 2.001 12.012 2zm0 1.711c2.21 0 4.288.86 5.852 2.424 1.565 1.564 2.427 3.64 2.426 5.85-.001 4.562-3.712 8.271-8.277 8.271a8.21 8.21 0 01-4.202-1.155l-.302-.18-3.123.82.834-3.042-.197-.314a8.2 8.2 0 01-1.258-4.398c.002-4.561 3.714-8.271 8.278-8.271z"/>
+        </svg>
+      </span>
+    </a>
+  </div>
+
+  <script src="app.js"></script>
+</body>
+</html>
